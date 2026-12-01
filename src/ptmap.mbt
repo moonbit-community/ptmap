@@ -18,6 +18,7 @@ pub type Key = Int32
 
 ///|
 /// Patricia tree map data structure
+#derive(Debug, Eq)
 pub enum T[V] {
   /// Empty map
   Empty
@@ -25,7 +26,7 @@ pub enum T[V] {
   Leaf(Key, V)
   /// Branch node with prefix, mask, and left/right subtrees
   Branch(Int32, Int32, T[V], T[V])
-} derive(Debug, Eq)
+}
 
 ///|
 /// Create an empty map

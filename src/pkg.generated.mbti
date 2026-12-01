@@ -10,11 +10,12 @@ import {
 // Errors
 
 // Types and methods
+#derive(Eq, @debug.Debug)
 pub enum T[V] {
   Empty
   Leaf(Int32, V)
   Branch(Int32, Int32, T[V], T[V])
-} derive(Eq, @debug.Debug)
+}
 pub fn[V] T::add(Self[V], Int32, V) -> Self[V]
 pub fn[V] T::bindings(Self[V]) -> Array[(Int32, V)]
 pub fn[V] T::cardinal(Self[V]) -> Int32
